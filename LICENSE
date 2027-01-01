@@ -1,17 +1,35 @@
-Copyright (c) 2026 Nzzhxl
+Copyright (c) 2026–2027 Nzzhxl
 
 NCL (Nzzhxl Coding Language)
+NBL (Nzzhxl Binary Language)
+Hereinafter collectively referred to as "the Software".
 
 All rights reserved.
 
-Permission is granted to use NCL (the language and its executable runtime)
-for the purpose of writing and executing NCL programs.
+Permission is granted to use the Software as distributed through official releases
+for the purpose of writing, converting, and executing programs.
+
+Users may create, modify, distribute, and commercially distribute their own programs
+written in NCL or NBL, provided such programs do not include or redistribute
+any part of the proprietary implementation of the Software.
 
 You are NOT permitted to:
-- copy, modify, reverse engineer, or decompile the NCL interpreter
-- redistribute the NCL interpreter or executable outside official releases
-- create derivative works based on the NCL interpreter
-- use any part of the NCL implementation in other projects
+- copy, modify, reverse engineer, or decompile the Software, except as permitted by applicable law
+- redistribute the Software or its executables outside official releases
+- create derivative works based on the implementation of the Software
+- use any part of the proprietary implementation of the Software in other projects
+- claim ownership of the Software or its original components
+- remove, alter, or obscure Nzzhxl copyright notices or this license
 
-NCL is distributed as a compiled executable only.
-The source code of the interpreter is not publicly available.
+Programs created using the Software remain the property of their respective creators,
+subject to applicable third-party rights.
+
+The Software is distributed through official releases as compiled executables.
+The source code of the implementation is proprietary and is not publicly available.
+
+Unauthorized redistribution, sale, licensing, or other commercial distribution
+of the Software is prohibited without prior written permission from Nzzhxl.
+
+The Software is provided "AS IS", without warranties of any kind.
+Nzzhxl is not liable for damages resulting from the use
+or inability to use the Software, to the extent permitted by applicable law.
